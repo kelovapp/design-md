@@ -10,12 +10,12 @@ colors:
   on-surface-variant: "#C3C3CC"
 typography:
   headline-display:
-    fontFamily: arcadiaDisplay
+    fontFamily: Arcadia Display
     fontSize: "49.3px"
     fontWeight: 480
     lineHeight: 1.1
   headline-lg:
-    fontFamily: arcadiaDisplay
+    fontFamily: Arcadia Display
     fontSize: "42px"
     fontWeight: 480
     lineHeight: 1.15
@@ -52,7 +52,7 @@ Values measured on [mercury.com](https://mercury.com/) with a headless browser o
 
 ## Overview
 
-A dark page: #EDEDF3 text on #171721. arcadiaDisplay for headlines, arcadia for body text. The home page headline is 49.3px at weight 480. No drop shadow on the home page.
+A dark page: #EDEDF3 text on #171721. Arcadia Display for headlines, arcadia for body text. The home page headline is 49.3px at weight 480. No drop shadow on the home page.
 
 ## Colors
 
@@ -63,10 +63,10 @@ A dark page: #EDEDF3 text on #171721. arcadiaDisplay for headlines, arcadia for 
 ## Typography
 
 Headline stack as served: `arcadiaDisplay, arcadiaDisplay Fallback`.
-arcadiaDisplay is Mercury's own or a licensed typeface. Without a license, use the page's own fallback or an open family of similar width.
+Arcadia Display is Mercury's own or a licensed typeface. Without a license, use the page's own fallback or an open family of similar width.
 
-- **headline-display:** arcadiaDisplay 49.3px, weight 480, line height 1.1.
-- **headline-lg:** arcadiaDisplay 42px, weight 480, line height 1.15, tracking 0.01em.
+- **headline-display:** Arcadia Display 49.3px, weight 480, line height 1.1.
+- **headline-lg:** Arcadia Display 42px, weight 480, line height 1.15, tracking 0.01em.
 - **body-sm:** arcadia 12px, weight 400, line height 1.4, tracking 0.02em.
 - **label-md:** arcadia 14px, weight 420.
 

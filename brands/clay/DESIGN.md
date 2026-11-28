@@ -12,30 +12,30 @@ colors:
   outline: "#F0F8FF"
 typography:
   headline-display:
-    fontFamily: Roobertvf
+    fontFamily: Roobert
     fontSize: "88px"
     fontWeight: 575
     lineHeight: 1
     letterSpacing: "-0.04em"
   headline-lg:
-    fontFamily: Roobertvf
+    fontFamily: Roobert
     fontSize: "72px"
     fontWeight: 500
     lineHeight: 1
     letterSpacing: "-0.03em"
   headline-md:
-    fontFamily: Roobertvf
+    fontFamily: Roobert
     fontSize: "48px"
     fontWeight: 500
     lineHeight: 1
     letterSpacing: "-0.04em"
   body-lg:
-    fontFamily: Roobertvf
+    fontFamily: Roobert
     fontSize: "24px"
     fontWeight: 400
     lineHeight: 1.3
   label-md:
-    fontFamily: Roobertvf
+    fontFamily: Roobert
     fontSize: "18px"
     fontWeight: 500
 rounded:
@@ -67,7 +67,7 @@ Values measured on [clay.com](https://clay.com/) with a headless browser on 2026
 
 ## Overview
 
-A light page: #000000 text on #FFFFFF. One family, Roobertvf, for headlines and body. The home page headline is 88px at weight 575, tracked in to -0.04em. No drop shadow on the home page.
+A light page: #000000 text on #FFFFFF. One family, Roobert, for headlines and body. The home page headline is 88px at weight 575, tracked in to -0.04em. No drop shadow on the home page.
 
 ## Colors
 
@@ -80,13 +80,13 @@ A light page: #000000 text on #FFFFFF. One family, Roobertvf, for headlines and 
 ## Typography
 
 Headline stack as served: `Roobertvf, Arial, sans-serif`.
-Roobertvf is Clay's own or a licensed typeface. Without a license, use the page's own fallback (Arial, sans-serif) or an open family of similar width.
+Roobert is Clay's own or a licensed typeface. Without a license, use the page's own fallback (Arial, sans-serif) or an open family of similar width.
 
-- **headline-display:** Roobertvf 88px, weight 575, line height 1, tracking -0.04em.
-- **headline-lg:** Roobertvf 72px, weight 500, line height 1, tracking -0.03em.
-- **headline-md:** Roobertvf 48px, weight 500, line height 1, tracking -0.04em.
-- **body-lg:** Roobertvf 24px, weight 400, line height 1.3.
-- **label-md:** Roobertvf 18px, weight 500.
+- **headline-display:** Roobert 88px, weight 575, line height 1, tracking -0.04em.
+- **headline-lg:** Roobert 72px, weight 500, line height 1, tracking -0.03em.
+- **headline-md:** Roobert 48px, weight 500, line height 1, tracking -0.04em.
+- **body-lg:** Roobert 24px, weight 400, line height 1.3.
+- **label-md:** Roobert 18px, weight 500.
 
 ## Layout
 

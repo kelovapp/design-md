@@ -12,13 +12,13 @@ colors:
   outline: "#E4E5D9"
 typography:
   headline-display:
-    fontFamily: seasonMix
+    fontFamily: Season Mix
     fontSize: "72px"
     fontWeight: 550
     lineHeight: 1
     letterSpacing: "-0.01em"
   headline-md:
-    fontFamily: seasonMix
+    fontFamily: Season Mix
     fontSize: "64px"
     fontWeight: 550
     lineHeight: 1.05
@@ -61,7 +61,7 @@ Values measured on [apollo.io](https://apollo.io/) with a headless browser on 20
 
 ## Overview
 
-A light page: #000000 text on #FFFFFF. seasonMix for headlines, abcDiatype for body text. The home page headline is 72px at weight 550, tracked in to -0.01em. No drop shadow on the home page.
+A light page: #000000 text on #FFFFFF. Season Mix for headlines, abcDiatype for body text. The home page headline is 72px at weight 550, tracked in to -0.01em. No drop shadow on the home page.
 
 ## Colors
 
@@ -74,10 +74,10 @@ A light page: #000000 text on #FFFFFF. seasonMix for headlines, abcDiatype for b
 ## Typography
 
 Headline stack as served: `seasonMix, seasonMix Fallback`.
-seasonMix is Apollo's own or a licensed typeface. Without a license, use the page's own fallback or an open family of similar width.
+Season Mix is Apollo's own or a licensed typeface. Without a license, use the page's own fallback or an open family of similar width.
 
-- **headline-display:** seasonMix 72px, weight 550, line height 1, tracking -0.01em.
-- **headline-md:** seasonMix 64px, weight 550, line height 1.05, tracking -0.01em.
+- **headline-display:** Season Mix 72px, weight 550, line height 1, tracking -0.01em.
+- **headline-md:** Season Mix 64px, weight 550, line height 1.05, tracking -0.01em.
 - **body-sm:** abcDiatype 12px, weight 400, line height 1.3.
 - **label-md:** soehne 18px, weight 400.
 

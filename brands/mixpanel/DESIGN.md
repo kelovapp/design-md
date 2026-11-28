@@ -12,19 +12,19 @@ colors:
   outline: "#EEEEEE"
 typography:
   headline-display:
-    fontFamily: Garnett Medium
+    fontFamily: Garnett
     fontSize: "48px"
     fontWeight: 400
     lineHeight: 1.2
     letterSpacing: "-0.02em"
   headline-lg:
-    fontFamily: Garnett Medium
+    fontFamily: Garnett
     fontSize: "48px"
     fontWeight: 400
     lineHeight: 1.2
     letterSpacing: "-0.02em"
   headline-md:
-    fontFamily: Garnett Medium
+    fontFamily: Garnett
     fontSize: "22px"
     fontWeight: 400
     lineHeight: 1.2
@@ -62,7 +62,7 @@ Values measured on [mixpanel.com](https://mixpanel.com/) with a headless browser
 
 ## Overview
 
-A light page: #1F2023 text on #FAFAFA. Garnett Medium for headlines, Garnett Regular for body text. The home page headline is 48px at weight 400, tracked in to -0.02em. Some surfaces carry a shadow.
+A light page: #1F2023 text on #FAFAFA. Garnett for headlines, Garnett Regular for body text. The home page headline is 48px at weight 400, tracked in to -0.02em. Some surfaces carry a shadow.
 
 ## Colors
 
@@ -75,11 +75,11 @@ A light page: #1F2023 text on #FAFAFA. Garnett Medium for headlines, Garnett Reg
 ## Typography
 
 Headline stack as served: `Garnett Medium, Garnett Medium Placeholder, sans-serif`.
-Garnett Medium is Mixpanel's own or a licensed typeface. Without a license, use the page's own fallback (Garnett Medium Placeholder, sans-serif) or an open family of similar width.
+Garnett is Mixpanel's own or a licensed typeface. Without a license, use the page's own fallback (Garnett Medium Placeholder, sans-serif) or an open family of similar width.
 
-- **headline-display:** Garnett Medium 48px, weight 400, line height 1.2, tracking -0.02em.
-- **headline-lg:** Garnett Medium 48px, weight 400, line height 1.2, tracking -0.02em.
-- **headline-md:** Garnett Medium 22px, weight 400, line height 1.2.
+- **headline-display:** Garnett 48px, weight 400, line height 1.2, tracking -0.02em.
+- **headline-lg:** Garnett 48px, weight 400, line height 1.2, tracking -0.02em.
+- **headline-md:** Garnett 22px, weight 400, line height 1.2.
 - **body-md:** Garnett Regular 16px, weight 400, line height 1.6, tracking 0.02em.
 - **label-md:** Source Sans Pro 12px, weight 600.
 

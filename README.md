@@ -1,6 +1,6 @@
-# DESIGN.md files for 102 real products
+# DESIGN.md files for 101 real products
 
-A [DESIGN.md](https://lookjar.com/resources/design-md-file) is a plain text file that tells an AI coding tool how an interface should look. This repository has one for 102 products (Stripe, Linear, Vercel, GitHub and Slack among them), each measured on the product's live home page.
+A [DESIGN.md](https://lookjar.com/resources/design-md-file) is a plain text file that tells an AI coding tool how an interface should look. This repository has one for 101 products (Stripe, Linear, Vercel, GitHub and Slack among them), each measured on the product's live home page.
 
 The values come from a headless browser that read the computed CSS of every visible element on 28 November 2026: background and text colours, the fill of the main button, font stacks, sizes, weights, tracking, corner radii, shadows, content width. Nothing was guessed from a screenshot or from memory. Each file follows Google's [DESIGN.md format](https://github.com/google-labs-code/design.md) (version alpha) and passes its linter, `npx @google/design.md lint`, with zero errors.
 
@@ -36,19 +36,19 @@ No logos, images, icons or copy from any brand are in this repository.
 
 We measured one page per product, the marketing home page, in the light colour scheme at 1440 × 900. A product's app can look different from its website. Hover and focus states were not read. Some brand fonts need a license; the file says so and gives the site's own fallback.
 
-60 of the 162 sites we measured are not here. They failed one of our checks: no readable headline, no filled button to take a primary colour from, a font served under an internal name, or a CSS background that disagreed with our screenshot of the same page. We left those out rather than publish a wrong value.
+61 of the 162 sites we measured are not here. They failed one of our checks: no readable headline, no filled button to take a primary colour from, a font served under an internal name, or a CSS background that disagreed with our screenshot of the same page. We left those out rather than publish a wrong value.
 
 If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issues) with the brand, the token and what you see.
 
-## The 102 files
+## The 101 files
 
-27 of them are dark pages.
+26 of them are dark pages.
 
 | Brand | Category | Headline font | Primary | Page | On Lookjar |
 |---|---|---|---|---|---|
 | [Airtable](brands/airtable/DESIGN.md) | Productivity | Archivo | `#181D26` | light | [screens](https://lookjar.com/brands/airtable) |
-| [Amplitude](brands/amplitude/DESIGN.md) | Analytics | Twemoji Country Flags | `#000000` | light | [screens](https://lookjar.com/brands/amplitude) |
-| [Apollo](brands/apollo/DESIGN.md) | CRM & sales | seasonMix | `#EBF212` | light | [screens](https://lookjar.com/brands/apollo) |
+| [Amplitude](brands/amplitude/DESIGN.md) | Analytics | Gellix | `#000000` | light | [screens](https://lookjar.com/brands/amplitude) |
+| [Apollo](brands/apollo/DESIGN.md) | CRM & sales | Season Mix | `#EBF212` | light | [screens](https://lookjar.com/brands/apollo) |
 | [Asana](brands/asana/DESIGN.md) | Productivity | TWK Lausanne | `#0D0D0D` | light | [screens](https://lookjar.com/brands/asana) |
 | [Auth0](brands/auth0/DESIGN.md) | Developer tools | Aeonik | `#FFFFFF` | dark | [screens](https://lookjar.com/brands/auth0) |
 | [BambooHR](brands/bamboohr/DESIGN.md) | HR | Fields | `#73C41D` | light | [screens](https://lookjar.com/brands/bamboohr) |
@@ -56,7 +56,7 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 | [Brex](brands/brex/DESIGN.md) | Finance | Inter | `#FF3D00` | light | [screens](https://lookjar.com/brands/brex) |
 | [Cal.com](brands/cal/DESIGN.md) | Productivity | Cal Sans | `#242424` | light | [screens](https://lookjar.com/brands/cal) |
 | [Calendly](brands/calendly/DESIGN.md) | Productivity | Calendly Sans | `#071A31` | light | [screens](https://lookjar.com/brands/calendly) |
-| [Clay](brands/clay/DESIGN.md) | CRM & sales | Roobertvf | `#CBD810` | light | [screens](https://lookjar.com/brands/clay) |
+| [Clay](brands/clay/DESIGN.md) | CRM & sales | Roobert | `#CBD810` | light | [screens](https://lookjar.com/brands/clay) |
 | [Clerk](brands/clerk/DESIGN.md) | Developer tools | Geist | `#42434D` | light | [screens](https://lookjar.com/brands/clerk) |
 | [Close](brands/close/DESIGN.md) | CRM & sales | Innovator Grotesk | `#1463FF` | light | [screens](https://lookjar.com/brands/close) |
 | [Coda](brands/coda/DESIGN.md) | Productivity | Calibre | `#141413` | light | [screens](https://lookjar.com/brands/coda) |
@@ -69,7 +69,7 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 | [Datadog](brands/datadog/DESIGN.md) | Developer tools | National | `#632CA6` | light | [screens](https://lookjar.com/brands/datadog) |
 | [dbt Labs](brands/dbt/DESIGN.md) | Developer tools | Polymath | `#FE6703` | light | [screens](https://lookjar.com/brands/dbt) |
 | [Deel](brands/deel/DESIGN.md) | HR | Bagoss Condensed | `#201148` | light | [screens](https://lookjar.com/brands/deel) |
-| [DeepL](brands/deepl/DESIGN.md) | AI | robotoLatin | `#0F2B46` | light | [screens](https://lookjar.com/brands/deepl) |
+| [DeepL](brands/deepl/DESIGN.md) | AI | Roboto | `#0F2B46` | light | [screens](https://lookjar.com/brands/deepl) |
 | [DigitalOcean](brands/digitalocean/DESIGN.md) | Developer tools | Plus Jakarta Sans | `#6FE0ED` | dark | [screens](https://lookjar.com/brands/digitalocean) |
 | [Discord](brands/discord/DESIGN.md) | Social | ABC Ginto Nord | `#FFFFFF` | dark | [screens](https://lookjar.com/brands/discord) |
 | [Doppler](brands/doppler/DESIGN.md) | Developer tools | DopplerRepro | `#00F575` | dark | [screens](https://lookjar.com/brands/doppler) |
@@ -85,7 +85,7 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 | [Granola](brands/granola/DESIGN.md) | AI | Quadrant | `#5B6F00` | light | [screens](https://lookjar.com/brands/granola) |
 | [HeyGen](brands/heygen/DESIGN.md) | AI | ABC Solar Display | `#00C3FF` | light | [screens](https://lookjar.com/brands/heygen) |
 | [HubSpot](brands/hubspot/DESIGN.md) | Marketing | HubSpot Serif | `#1F1F1F` | light | [screens](https://lookjar.com/brands/hubspot) |
-| [Inngest](brands/inngest/DESIGN.md) | Developer tools | WhyteV1 | `#F65C4F` | dark | [screens](https://lookjar.com/brands/inngest) |
+| [Inngest](brands/inngest/DESIGN.md) | Developer tools | Whyte | `#F65C4F` | dark | [screens](https://lookjar.com/brands/inngest) |
 | [Intercom](brands/intercom/DESIGN.md) | Communication | Saans | `#111111` | light | [screens](https://lookjar.com/brands/intercom) |
 | [Jasper](brands/jasper/DESIGN.md) | AI | Feature | `#00063D` | light | [screens](https://lookjar.com/brands/jasper) |
 | [JetBrains](brands/jetbrains/DESIGN.md) | Developer tools | JetBrains Sans | `#19191C` | dark | [screens](https://lookjar.com/brands/jetbrains) |
@@ -97,9 +97,9 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 | [Liveblocks](brands/liveblocks/DESIGN.md) | Developer tools | Suisse Intl | `#FFFFFF` | dark | [screens](https://lookjar.com/brands/liveblocks) |
 | [Mailchimp](brands/mailchimp/DESIGN.md) | Marketing | Means | `#FFE01B` | light | [screens](https://lookjar.com/brands/mailchimp) |
 | [Make](brands/make/DESIGN.md) | Productivity | Satoshi | `#8F4BD2` | light | [screens](https://lookjar.com/brands/make) |
-| [Mercury](brands/mercury/DESIGN.md) | Finance | arcadiaDisplay | `#5266EB` | dark | [screens](https://lookjar.com/brands/mercury) |
+| [Mercury](brands/mercury/DESIGN.md) | Finance | Arcadia Display | `#5266EB` | dark | [screens](https://lookjar.com/brands/mercury) |
 | [Miro](brands/miro/DESIGN.md) | Productivity | Apris Regular | `#FDE050` | light | [screens](https://lookjar.com/brands/miro) |
-| [Mixpanel](brands/mixpanel/DESIGN.md) | Analytics | Garnett Medium | `#1F2023` | light | [screens](https://lookjar.com/brands/mixpanel) |
+| [Mixpanel](brands/mixpanel/DESIGN.md) | Analytics | Garnett | `#1F2023` | light | [screens](https://lookjar.com/brands/mixpanel) |
 | [Modal](brands/modal/DESIGN.md) | Developer tools | ABC Diatype | `#E3E5E1` | dark | [screens](https://lookjar.com/brands/modal) |
 | [monday.com](brands/monday/DESIGN.md) | Productivity | Poppins | `#6161FF` | light | [screens](https://lookjar.com/brands/monday) |
 | [Monzo](brands/monzo/DESIGN.md) | Finance | Monzo Sans Display | `#091723` | light | [screens](https://lookjar.com/brands/monzo) |
@@ -120,7 +120,6 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 | [Railway](brands/railway/DESIGN.md) | Developer tools | IBM Plex Serif | `#59497A` | dark | [screens](https://lookjar.com/brands/railway) |
 | [Ramp](brands/ramp/DESIGN.md) | Finance | Lausanne | `#2B2E35` | light | [screens](https://lookjar.com/brands/ramp) |
 | [Raycast](brands/raycast/DESIGN.md) | Productivity | Inter | `#E6E6E6` | dark | [screens](https://lookjar.com/brands/raycast) |
-| [Redis](brands/redis/DESIGN.md) | Developer tools | primaryFont | `#351D22` | dark | [screens](https://lookjar.com/brands/redis) |
 | [Render](brands/render/DESIGN.md) | Developer tools | PP Neue Montreal | `#0D0D0D` | light | [screens](https://lookjar.com/brands/render) |
 | [Replicate](brands/replicate/DESIGN.md) | AI | Basier Square | `#000000` | light | [screens](https://lookjar.com/brands/replicate) |
 | [Rive](brands/rive/DESIGN.md) | Design | Orbitron | `#FFFFFF` | dark | [screens](https://lookjar.com/brands/rive) |

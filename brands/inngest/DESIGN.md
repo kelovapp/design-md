@@ -10,7 +10,7 @@ colors:
   on-surface-variant: "#B3B3B3"
 typography:
   headline-display:
-    fontFamily: WhyteV1
+    fontFamily: Whyte
     fontSize: "72px"
     fontWeight: 400
     lineHeight: 0.95
@@ -57,7 +57,7 @@ Values measured on [inngest.com](https://inngest.com/) with a headless browser o
 
 ## Overview
 
-A dark page: #FFFFFF text on #1C1C1C. WhyteV1 for headlines, CircularXX for body text. The home page headline is 72px at weight 400, tracked in to -0.02em. No drop shadow on the home page.
+A dark page: #FFFFFF text on #1C1C1C. Whyte for headlines, CircularXX for body text. The home page headline is 72px at weight 400, tracked in to -0.02em. No drop shadow on the home page.
 
 ## Colors
 
@@ -68,9 +68,9 @@ A dark page: #FFFFFF text on #1C1C1C. WhyteV1 for headlines, CircularXX for body
 ## Typography
 
 Headline stack as served: `WhyteV1, Whyte, Inter, -apple-system, system-ui, Segoe UI, Roboto, sans-serif`.
-WhyteV1 is Inngest's own or a licensed typeface. Without a license, use the page's own fallback (Whyte, Inter, -apple-system) or an open family of similar width.
+Whyte is Inngest's own or a licensed typeface. Without a license, use the page's own fallback (Whyte, Inter, -apple-system) or an open family of similar width.
 
-- **headline-display:** WhyteV1 72px, weight 400, line height 0.95, tracking -0.02em.
+- **headline-display:** Whyte 72px, weight 400, line height 0.95, tracking -0.02em.
 - **headline-lg:** Whyte Inktrap 40px, weight 400, line height 1.25, tracking -0.01em.
 - **body-lg:** CircularXX 20px, weight 400, line height 1.5, tracking -0.01em.
 - **label-md:** WhyteMonoV1 12px, weight 600.

@@ -12,13 +12,13 @@ colors:
   outline: "#E2E4E9"
 typography:
   headline-display:
-    fontFamily: Twemoji Country Flags
+    fontFamily: Gellix
     fontSize: "72px"
     fontWeight: 600
     lineHeight: 1
     letterSpacing: "-0.014em"
   headline-md:
-    fontFamily: Twemoji Country Flags
+    fontFamily: Gellix
     fontSize: "22px"
     fontWeight: 600
     lineHeight: 1.09
@@ -29,7 +29,7 @@ typography:
     fontWeight: 400
     lineHeight: 1.5
   label-md:
-    fontFamily: Twemoji Country Flags
+    fontFamily: Gellix
     fontSize: "16px"
     fontWeight: 600
 rounded:
@@ -60,7 +60,7 @@ Values measured on [amplitude.com](https://amplitude.com/) with a headless brows
 
 ## Overview
 
-A light page: #000000 text on #FFFFFF. Twemoji Country Flags for headlines, ibm plex sans for body text. The home page headline is 72px at weight 600, tracked in to -0.014em. Some surfaces carry a shadow.
+A light page: #000000 text on #FFFFFF. Gellix for headlines, ibm plex sans for body text. The home page headline is 72px at weight 600, tracked in to -0.014em. Some surfaces carry a shadow.
 
 ## Colors
 
@@ -73,12 +73,12 @@ A light page: #000000 text on #FFFFFF. Twemoji Country Flags for headlines, ibm 
 ## Typography
 
 Headline stack as served: `Twemoji Country Flags, Gellix, Arial, ui-sans-serif, system-ui, sans-serif, Apple Color Em…`.
-Twemoji Country Flags is Amplitude's own or a licensed typeface. Without a license, use the page's own fallback (Gellix, Arial, ui-sans-serif) or an open family of similar width.
+Gellix is Amplitude's own or a licensed typeface. Without a license, use the page's own fallback (Gellix, Arial, ui-sans-serif) or an open family of similar width.
 
-- **headline-display:** Twemoji Country Flags 72px, weight 600, line height 1, tracking -0.014em.
-- **headline-md:** Twemoji Country Flags 22px, weight 600, line height 1.09, tracking -0.023em.
+- **headline-display:** Gellix 72px, weight 600, line height 1, tracking -0.014em.
+- **headline-md:** Gellix 22px, weight 600, line height 1.09, tracking -0.023em.
 - **body-md:** ibm plex sans 14.4px, weight 400, line height 1.5.
-- **label-md:** Twemoji Country Flags 16px, weight 600.
+- **label-md:** Gellix 16px, weight 600.
 
 ## Layout
 

@@ -11,22 +11,22 @@ colors:
   outline: "#FFFFFF"
 typography:
   headline-display:
-    fontFamily: robotoLatin
+    fontFamily: Roboto
     fontSize: "48px"
     fontWeight: 300
     lineHeight: 1.2
   headline-lg:
-    fontFamily: robotoLatin
+    fontFamily: Roboto
     fontSize: "36px"
     fontWeight: 300
     lineHeight: 1.11
   body-lg:
-    fontFamily: robotoLatin
+    fontFamily: Roboto
     fontSize: "18px"
     fontWeight: 400
     lineHeight: 1.4
   label-md:
-    fontFamily: robotoLatin
+    fontFamily: Roboto
     fontSize: "16px"
     fontWeight: 600
 rounded:
@@ -53,7 +53,7 @@ Values measured on [deepl.com](https://deepl.com/) with a headless browser on 20
 
 ## Overview
 
-A light page: #292929 text on #F5F5F5. One family, robotoLatin, for headlines and body. The home page headline is 48px at weight 300. No drop shadow on the home page.
+A light page: #292929 text on #F5F5F5. One family, Roboto, for headlines and body. The home page headline is 48px at weight 300. No drop shadow on the home page.
 
 ## Colors
 
@@ -65,12 +65,11 @@ A light page: #292929 text on #F5F5F5. One family, robotoLatin, for headlines an
 ## Typography
 
 Headline stack as served: `robotoLatin, robotoLatin Fallback, sans-serif`.
-robotoLatin is DeepL's own or a licensed typeface. Without a license, use the page's own fallback (sans-serif) or an open family of similar width.
 
-- **headline-display:** robotoLatin 48px, weight 300, line height 1.2.
-- **headline-lg:** robotoLatin 36px, weight 300, line height 1.11.
-- **body-lg:** robotoLatin 18px, weight 400, line height 1.4.
-- **label-md:** robotoLatin 16px, weight 600.
+- **headline-display:** Roboto 48px, weight 300, line height 1.2.
+- **headline-lg:** Roboto 36px, weight 300, line height 1.11.
+- **body-lg:** Roboto 18px, weight 400, line height 1.4.
+- **label-md:** Roboto 16px, weight 600.
 
 ## Layout
 
