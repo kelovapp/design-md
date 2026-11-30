@@ -1,0 +1,10 @@
+name: Add a brand
+description: Ask for a product to be added
+labels: [new-brand]
+body:
+  - type: input
+    id: brand
+    attributes:
+      label: Brand and home page URL
+    validations:
+      required: true

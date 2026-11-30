@@ -150,7 +150,7 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 
 ## Lookjar
 
-[Lookjar](https://lookjar.com) is a library of real screens from real products, sorted by page type, for people who build with AI tools. Every screen copies as a prompt, as code or as Figma layers. The "screens" links above open the pages these values were measured on.
+[Lookjar](https://lookjar.com/?utm_source=github) is a library of real screens from real products, sorted by page type, for people who build with AI tools. Every screen copies as a prompt, as code or as Figma layers. The "screens" links above open the pages these values were measured on.
 
 ## Not affiliated
 

@@ -1,0 +1,24 @@
+name: Wrong value
+description: A token in a DESIGN.md file does not match the live page
+labels: [wrong-value]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      placeholder: brands/linear/DESIGN.md
+    validations:
+      required: true
+  - type: input
+    id: token
+    attributes:
+      label: Token
+      placeholder: colors.primary
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Value in the file and value you see on the live page
+    validations:
+      required: true
