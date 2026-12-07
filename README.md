@@ -32,6 +32,10 @@ Our advice: don't ship someone else's look as-is. Take the file closest to the f
 
 No logos, images, icons or copy from any brand are in this repository.
 
+## Beyond the look: the 5 states block
+
+A DESIGN.md covers colours, type and spacing. It does not tell the AI to build the empty, loading, error, success and cancelled states, and by default it skips them. [`snippets/five-states.md`](snippets/five-states.md) is a ten-line block to paste into your `CLAUDE.md` or `AGENTS.md`, with the before and after of one test.
+
 ## Limits
 
 We measured one page per product, the marketing home page, in the light colour scheme at 1440 × 900. A product's app can look different from its website. Hover and focus states were not read. Some brand fonts need a license; the file says so and gives the site's own fallback.
