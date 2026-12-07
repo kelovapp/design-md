@@ -1,8 +1,8 @@
 # The 5 states block
 
-A DESIGN.md says how an interface looks. It says nothing about what the screen does when there is no data, when the network is slow, when a request fails, when it works, or when the user changes their mind. AI coding tools build the happy path and stop there.
+A DESIGN.md says how an interface looks. It says nothing about what the screen does when there is no data, when the network is slow, when a request fails, when it works, or when the user changes their mind. In our test, the AI built the happy path and stopped there.
 
-Paste the block below into your `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/` or the top of your `DESIGN.md`. Ten lines.
+Paste the block below into your `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/` or the top of your `DESIGN.md`. Nine lines.
 
 ```md
 ## The 5 states block

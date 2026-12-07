@@ -34,7 +34,7 @@ No logos, images, icons or copy from any brand are in this repository.
 
 ## Beyond the look: the 5 states block
 
-A DESIGN.md covers colours, type and spacing. It does not tell the AI to build the empty, loading, error, success and cancelled states, and by default it skips them. [`snippets/five-states.md`](snippets/five-states.md) is a ten-line block to paste into your `CLAUDE.md` or `AGENTS.md`, with the before and after of one test.
+A DESIGN.md covers colours, type and spacing. It does not tell the AI to build the empty, loading, error, success and cancelled states, and in our test it skipped them. [`snippets/five-states.md`](snippets/five-states.md) is a nine-line block to paste into your `CLAUDE.md` or `AGENTS.md`, with the before and after of one test.
 
 ## Limits
 
