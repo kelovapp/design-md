@@ -152,6 +152,43 @@ If a value is wrong, [open an issue](https://github.com/kelovapp/design-md/issue
 
 [Lookjar](https://lookjar.com/?utm_source=github) is a library of real screens from real products, sorted by page type, for people who build with AI tools. Every screen copies as a prompt, as code or as Figma layers. The "screens" links above open the pages these values were measured on.
 
+## Lookjar MCP server
+
+The same screens, brands and measured values are available to your AI tool as a remote [MCP](https://modelcontextprotocol.io) server, so it can look up real interfaces while it writes code instead of designing from memory.
+
+- **Server address:** `https://lookjar.com/mcp` (streamable HTTP, no local install)
+- **Registry name:** `com.lookjar/lookjar` in the official MCP Registry
+- **Sign-in:** OAuth. The first time your tool connects, a Lookjar page opens: sign in, press Authorize, done. No API key to copy.
+- **Limit:** 200 calls per day per account. Building one screen from Lookjar usually takes 5 to 10 calls.
+
+### What it can do
+
+| Tool | What it does |
+|---|---|
+| `search_screens` | Find screens by words, platform (web or iOS), page type, light or dark theme, brand or category |
+| `get_screen` | Read one screen as a measured prompt (every screen), or as React, HTML or SwiftUI where the screen has code |
+| `get_section` | Read one block of a page: hero, pricing, footer and so on |
+| `list_brands` | List the brands in the library |
+| `get_brand` | Read one brand: colours, font and button measured on its site, plus its list of screens |
+
+All five tools are read-only. They do not change anything on your machine or on your account.
+
+### Add it to your tool
+
+| Tool | How |
+|---|---|
+| Claude Code | `claude mcp add --transport http lookjar https://lookjar.com/mcp`, then `/mcp` to sign in |
+| Cursor | In `~/.cursor/mcp.json`: `{"mcpServers":{"lookjar":{"url":"https://lookjar.com/mcp"}}}` |
+| VS Code | In `.vscode/mcp.json`: `{"servers":{"lookjar":{"type":"http","url":"https://lookjar.com/mcp"}}}` |
+| Codex | `codex mcp add lookjar --url https://lookjar.com/mcp` |
+| Claude (app and web), ChatGPT | Add a custom connector in the settings and paste the server address |
+
+### Example
+
+Ask your tool: "Use Lookjar to find three pricing pages from developer tools, then build mine with the same spacing and type scale." It searches, reads the measured values and builds from them. Do not copy a brand's logo, photos or text.
+
+More: [lookjar.com/mcp](https://lookjar.com/mcp?utm_source=github). The registry metadata for this server is in [`server.json`](server.json).
+
 ## Not affiliated
 
 None of these companies made, reviewed or endorsed these files. Every brand name is a trademark of its owner and is used here only to say which public website was measured. If you represent one of these companies and want your file changed or removed, open an issue and we will do it.
