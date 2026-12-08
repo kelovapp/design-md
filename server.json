@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lookjar/lookjar",
+  "title": "Lookjar",
+  "description": "Real product screens with measured prompts and code, to build from interfaces that ship.",
+  "websiteUrl": "https://lookjar.com/mcp",
+  "repository": {
+    "url": "https://github.com/kelovapp/design-md",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [{ "type": "streamable-http", "url": "https://lookjar.com/mcp" }]
+}
