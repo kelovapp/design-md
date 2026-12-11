@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Linear
-description: "Design tokens observed on the public home page of linear.app, read from computed CSS on 2026-11-28. Unofficial, not affiliated with Linear."
+description: "Design tokens observed on the public home page of linear.app, read from computed CSS on 2026-12-11. Unofficial, not affiliated with Linear."
 colors:
   primary: "#E5E5E6"
   on-primary: "#08090A"
@@ -13,37 +13,35 @@ colors:
 typography:
   headline-display:
     fontFamily: Inter
-    fontSize: "64px"
-    fontWeight: 510
+    fontSize: "44px"
+    fontWeight: 590
     lineHeight: 1
-    letterSpacing: "-0.022em"
+    letterSpacing: "-0.01em"
   headline-lg:
     fontFamily: Inter
-    fontSize: "48px"
-    fontWeight: 510
-    lineHeight: 1
-    letterSpacing: "-0.022em"
+    fontSize: "32px"
+    fontWeight: 590
+    lineHeight: 1.25
+    letterSpacing: "-0.005em"
   headline-md:
     fontFamily: Inter
-    fontSize: "20px"
+    fontSize: "24px"
     fontWeight: 590
     lineHeight: 1.33
-    letterSpacing: "-0.012em"
   body-md:
     fontFamily: Inter
-    fontSize: "15px"
+    fontSize: "16px"
     fontWeight: 400
-    lineHeight: 1.6
-    letterSpacing: "-0.011em"
+    lineHeight: 1.5
   label-md:
     fontFamily: Inter
-    fontSize: "13px"
+    fontSize: "15px"
     fontWeight: 510
 rounded:
-  sm: "4px"
-  md: "8px"
-  lg: "9px"
-  xl: "12px"
+  sm: "8px"
+  md: "12px"
+  lg: "16px"
+  xl: "20px"
   full: "9999px"
 spacing:
   container: "1436px"
@@ -52,18 +50,18 @@ components:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     rounded: "{rounded.full}"
-    padding: "12px"
-    height: "32px"
+    padding: "16px"
+    height: "40px"
     typography: "{typography.label-md}"
 ---
 
 # Linear
 
-Values measured on [linear.app](https://linear.app/) with a headless browser on 2026-11-28: computed styles of the visible elements, light color scheme, 1440 × 900 viewport. Screens of this site, page by page, are on [Lookjar](https://lookjar.com/brands/linear).
+Values measured on [linear.app](https://linear.app/) with a headless browser on 2026-12-11: computed styles of the visible elements, light color scheme, 1440 × 900 viewport. Screens of this site, page by page, are on [Lookjar](https://lookjar.com/brands/linear).
 
 ## Overview
 
-A dark page: #F7F8F8 text on #08090A. One family, Inter, for headlines and body. The home page headline is 64px at weight 510, tracked in to -0.022em. Some surfaces carry a shadow.
+A dark page: #F7F8F8 text on #08090A. One family, Inter, for headlines and body. The home page headline is 44px at weight 590, tracked in to -0.01em. Some surfaces carry a shadow.
 
 ## Colors
 
@@ -77,11 +75,11 @@ A dark page: #F7F8F8 text on #08090A. One family, Inter, for headlines and body.
 
 Headline stack as served: `Inter Variable, SF Pro Display, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu…`.
 
-- **headline-display:** Inter 64px, weight 510, line height 1, tracking -0.022em.
-- **headline-lg:** Inter 48px, weight 510, line height 1, tracking -0.022em.
-- **headline-md:** Inter 20px, weight 590, line height 1.33, tracking -0.012em.
-- **body-md:** Inter 15px, weight 400, line height 1.6, tracking -0.011em.
-- **label-md:** Inter 13px, weight 510.
+- **headline-display:** Inter 44px, weight 590, line height 1, tracking -0.01em.
+- **headline-lg:** Inter 32px, weight 590, line height 1.25, tracking -0.005em.
+- **headline-md:** Inter 24px, weight 590, line height 1.33.
+- **body-md:** Inter 16px, weight 400, line height 1.5.
+- **label-md:** Inter 15px, weight 510.
 
 ## Layout
 
@@ -89,11 +87,11 @@ Content is held in a 1436px column (the most common `max-width` between 900 and 
 
 ## Elevation & Depth
 
-Shadow seen most often: `rgba(0, 0, 0, 0.25) 0px 2px 32px 0px`.
+Shadow seen most often: `lch(100 0 0 / 0.137) 0px 0px 0px 1px, lch(0 0 0 / 0.3) 0px 0.5px 1px 1px`.
 
 ## Shapes
 
-Radii in use: sm 4px, md 8px, lg 9px, xl 12px, full 9999px. The main button uses rounded.full.
+Radii in use: sm 8px, md 12px, lg 16px, xl 20px, full 9999px. The main button uses rounded.full.
 
 ## Motion
 
@@ -101,17 +99,17 @@ Links and buttons change state in 100ms (`ease`).
 
 ## Components
 
-- **button-primary:** 32px tall, 12px padding, 13px label at weight 510.
+- **button-primary:** 40px tall, 16px padding, 15px label at weight 510.
 
 ## Do's and Don'ts
 
-- Do set headlines at weight 510.
-- Do tighten large headlines (-0.022em at 64px).
-- Do keep body text at 15px with a 1.6 line height.
+- Do set hero and section headlines at weight 590.
+- Do tighten large headlines (-0.01em at 44px).
+- Do keep body text at 16px with a 1.5 line height.
 - Do keep #E5E5E6 for the main action on each screen.
 - Do use fully rounded (pill) buttons.
 - Don't copy the Linear logo, illustrations, photos or wording, and don't present your product as made by or linked to Linear.
 
 ---
 
-Unofficial. Linear is a trademark of its owner. These values describe how linear.app rendered publicly on 2026-11-28 and can change at any time. [Report a wrong value](https://github.com/kelovapp/design-md/issues).
+Unofficial. Linear is a trademark of its owner. These values describe how linear.app rendered publicly on 2026-12-11 and can change at any time. [Report a wrong value](https://github.com/kelovapp/design-md/issues).
